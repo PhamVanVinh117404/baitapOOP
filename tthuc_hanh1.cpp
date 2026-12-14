@@ -72,19 +72,19 @@ double Xe::TinhPhiDoXe(){
 		default: return;
 	}
 	if(gioVao >= 6 && gioVao << 10){
-		if(thoiLuong > 2){
-			Phi = Phi_loai_xe*2*1.3 + (thoiLuong-2)*Phi_loai_xe)*0,9;
+		if(thoiGianDo > 2){
+			Phi = Phi_loai_xe*2*1.3 + (thoiGianDo-2)*Phi_loai_xe)*0,9;
 		}
 		else{
-			Phi = Phi_loai_xe*thoiLuong*1.3;
+			Phi = Phi_loai_xe*thoiGianDo*1.3;
 		}
 	}
 	else{
-		if(thoiLuong > 2){
-			Phi = Phi_loai_xe*2*0,95 + (thoiLuong-2)*Phi_loai_xe)*0,9;
+		if(thoiGianDo > 2){
+			Phi = Phi_loai_xe*2*0,95 + (thoiGianDo-2)*Phi_loai_xe)*0,9;
 		}
 		else{
-			Phi = Phi_loai_xe*thoiLuong*0,95;
+			Phi = Phi_loai_xe*thoiGianDo*0,95;
 		}
 	}
 	return Phi;
